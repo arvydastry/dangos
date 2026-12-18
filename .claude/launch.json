@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "dangos", "runtimeExecutable": "python3", "runtimeArgs": ["serve.py", "8195"], "port": 8195 }
+  ]
+}
