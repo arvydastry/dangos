@@ -14,6 +14,10 @@ Statinis HTML, CSS ir JS, be priklausomybių. Įkelti į serverį: `index.html` 
 - Iš `index.html` išimti `noindex, nofollow`, pridėti `<link rel="canonical" href="https://www.dangos.lt/">`, o `og:url` ir `og:image` adresus pakeisti į dangos.lt.
 - Seniems vidiniams dangos.lt adresams padaryti 301 nukreipimus.
 
+## Slapukai
+
+`assets/js/slapukai.js`: sutikimo juosta, pasirinkimas saugomas 6 mėn. slapuke „slapukai“, keičiamas poraštėje per „Slapukų nustatymai“. „Google Analytics“ kraunama tik lankytojui sutikus ir tik įrašius kodą į `GA_ID` failo viršuje. Kol `GA_ID` tuščias, statistika nerenkama.
+
 ## Iš kur duomenys
 
 | Kas | Šaltinis |
@@ -21,6 +25,8 @@ Statinis HTML, CSS ir JS, be priklausomybių. Įkelti į serverį: `index.html` 
 | Gaminiai, aprašymai, medžiagų grupės, darbo laikas, bendras telefonas ir el. paštas | dangos.lt |
 | Įmonės ir PVM kodai, kontaktiniai asmenys | eternitex.lt/kontaktai ir dangos.lt |
 | „Eternit“ lakštų matmenys | dangos.lt, pločiai sutikrinti su eternitex.lt |
+| Medžiagų sąrašai, gamintojai, Algio telefonas | kliento pataisos, 2026-12-22 |
+| „Etna“, „Mitto“, „RoofArt“ logotipai | etna.lt, mitto.lt, „RoofArt“ katalogas iš eternitex.lt |
 | Nuotraukos | abi svetainės. Hero nuotraukai viršuje pratęstas dangus |
 
 ## Dizainas

@@ -42,7 +42,7 @@ a { color: var(--zalia-t); text-underline-offset: .2em; text-decoration-thicknes
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .ic { width: 1.25em; height: 1.25em; fill: currentColor; flex: none; }
 /* Aprašyta čia, o ne :root, kad kiekvienas elementas galėtų turėti savo --kampas */
-.foto, .btn, .eternit { --nukirsta: polygon(0 0, calc(100% - var(--kampas)) 0, 100% var(--kampas), 100% 100%, var(--kampas) 100%, 0 calc(100% - var(--kampas))); }
+.foto, .btn, .eternit, .slapukai-in { --nukirsta: polygon(0 0, calc(100% - var(--kampas)) 0, 100% var(--kampas), 100% 100%, var(--kampas) 100%, 0 calc(100% - var(--kampas))); }
 .foto { width: 100%; object-fit: cover; clip-path: var(--nukirsta); background: var(--fonas-2); }
 .praleisti { position: fixed; left: 1rem; top: -5rem; z-index: 30; padding: .75rem 1.25rem; background: var(--melyna); color: #fff; }
 .praleisti:focus { top: 1rem; }
@@ -70,6 +70,24 @@ a { color: var(--zalia-t); text-underline-offset: .2em; text-decoration-thicknes
 .btn-2:focus-visible, .btn-b:focus-visible { outline-color: var(--melyna); }
 .btn-b { background: #fff; color: var(--melyna-t); }
 .btn-b:hover { background: #dfe7f4; }
+
+.btn-m { border: 0; background: var(--melyna); font-family: inherit; font-size: 1rem; cursor: pointer; }
+.btn-m:hover { background: var(--melyna-t); }
+.nuoroda { padding: .25rem 0; border: 0; background: none; color: var(--zalia-t); font: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; cursor: pointer; }
+
+/* Slapukai: abu mygtukai vienodi, kad atsisakyti būtų taip pat lengva kaip sutikti */
+.slapukai { position: fixed; left: 1.25rem; bottom: 1.25rem; z-index: 25; width: min(100% - 2.5rem, 430px); filter: drop-shadow(0 10px 22px rgb(14 33 89 / .28)); }
+.slapukai[hidden] { display: none; }
+.slapukai-in { max-height: calc(100vh - var(--virsus) - 2.5rem); overflow-y: auto; padding: 1.5rem; background: #fff; clip-path: var(--nukirsta); }
+.slapukai h2 { font-size: 1.3rem; letter-spacing: -.01em; }
+.slapukai h2:focus { outline: 0; }
+.slapukai p, .slapukai dd { font-size: 1rem; line-height: 1.5; }
+.slapukai-in > p { margin-top: .5rem; }
+.slapukai details { margin-top: .6rem; }
+.slapukai summary { padding: .3rem 0; color: var(--zalia-t); font-size: 1rem; font-weight: 600; cursor: pointer; }
+.slapukai dt { margin-top: .5rem; font-weight: 600; }
+.slapukai details p { margin-top: .6rem; }
+.slapukai-btn { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-top: 1rem; }
 
 /* Viršus */
 .virsus { position: sticky; top: 0; z-index: 20; background: #fff; }
@@ -181,6 +199,7 @@ address { max-width: 14em; margin-bottom: .6rem; color: var(--melyna-t); font-si
 .zmones li { display: flex; flex-direction: column; align-items: flex-start; }
 .zmones h3 { font-size: 1.1rem; }
 .zmones p { margin-top: .3rem; }
+.zmones a + p { margin-top: .9rem; }
 .zmones a { font-size: 1.2rem; font-weight: 650; text-decoration: none; white-space: nowrap; }
 
 /* Apačia */
@@ -230,6 +249,8 @@ address { max-width: 14em; margin-bottom: .6rem; color: var(--melyna-t); font-si
 @media (max-width: 600px) {
   :root { --virsus: 68px; --kampas: 16px; }
   .logo img { height: 52px; }
+  .slapukai { left: .75rem; bottom: .75rem; width: calc(100% - 1.5rem); }
+  .slapukai-in { padding: 1.15rem 1.25rem; }
   .btn-tel { padding-inline: 1rem; }
   .hero { min-height: min(calc(100svh - var(--virsus)), 760px); }
   .hero-foto { object-position: 24% 100%; }
@@ -259,4 +280,5 @@ address { max-width: 14em; margin-bottom: .6rem; color: var(--melyna-t); font-si
   .etx h2, .etx-nuor a { color: #000; }
   .laukia { opacity: 1 !important; transform: none !important; }
   .virsus { position: static; }
+  .slapukai { display: none; }
 }
